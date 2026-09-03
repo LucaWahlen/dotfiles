@@ -1,0 +1,2 @@
+# Ignore git metadata when stowing
+\.git.*

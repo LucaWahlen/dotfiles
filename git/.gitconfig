@@ -1,0 +1,15 @@
+[user]
+	name = Luca Wahlen
+	email = 46722254+LucaWahlen@users.noreply.github.com
+
+[init]
+	defaultBranch = main
+
+[pull]
+	rebase = true
+
+[push]
+	autoSetupRemote = true
+
+[core]
+	autocrlf = input

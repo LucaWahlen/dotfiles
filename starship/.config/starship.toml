@@ -1,0 +1,13 @@
+# Starship prompt configuration
+# Docs: https://starship.rs/config/
+
+# Wait 10ms for starship to redraw the prompt
+command_timeout = 10
+
+# Don't print a new line at the start of the prompt
+add_newline = false
+
+# Custom prompt characters
+[character]
+success_symbol = "[❯](green)"
+error_symbol = "[❯](red)"
