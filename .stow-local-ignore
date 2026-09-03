@@ -1,2 +1,5 @@
 # Ignore git metadata when stowing
 \.git.*
+
+# Local helper scripts, not meant to be symlinked
+scripts
