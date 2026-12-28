@@ -30,3 +30,6 @@ case ":$PATH:" in *":$BUN_INSTALL/bin:"*) ;; *) export PATH="$BUN_INSTALL/bin:$P
 
 # starship prompt
 eval "$(starship init bash)"
+
+# direnv
+eval "$(direnv hook bash)"

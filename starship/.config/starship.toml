@@ -1,8 +1,8 @@
 # Starship prompt configuration
 # Docs: https://starship.rs/config/
 
-# Wait 10ms for starship to redraw the prompt
-command_timeout = 10
+# Max time (ms) starship waits for external commands before timing out (default: 500)
+command_timeout = 500
 
 # Don't print a new line at the start of the prompt
 add_newline = false
